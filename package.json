@@ -1,0 +1,5 @@
+{
+  "name": "ecom-logistics-monorepo",
+  "private": true,
+  "workspaces": ["backend","web","mobile"]
+}
